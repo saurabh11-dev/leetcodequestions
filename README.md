@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/0011-container-with-most-water) |
 | [2502-sort-the-people](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/2502-sort-the-people) |
 ## Hash Table
 |  |
@@ -19,4 +20,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2502-sort-the-people](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/2502-sort-the-people) |
+## Two Pointers
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/0011-container-with-most-water) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
