@@ -11,10 +11,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/0013-roman-to-integer) |
 | [2502-sort-the-people](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/2502-sort-the-people) |
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/0013-roman-to-integer) |
 | [2502-sort-the-people](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/2502-sort-the-people) |
 ## Sorting
 |  |
@@ -28,4 +30,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/0011-container-with-most-water) |
+## Math
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/0013-roman-to-integer) |
 <!---LeetCode Topics End-->
