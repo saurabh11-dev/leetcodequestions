@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/0011-container-with-most-water) |
+| [0136-single-number](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/0136-single-number) |
 | [1038-number-of-squareful-arrays](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/1038-number-of-squareful-arrays) |
 | [2502-sort-the-people](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/2502-sort-the-people) |
 ## Hash Table
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/0136-single-number) |
 | [1038-number-of-squareful-arrays](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/1038-number-of-squareful-arrays) |
 ## Bitmask
 |  |
