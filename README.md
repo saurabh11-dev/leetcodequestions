@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/0011-container-with-most-water) |
 | [0136-single-number](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/0136-single-number) |
+| [0474-ones-and-zeroes](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/0474-ones-and-zeroes) |
 | [1038-number-of-squareful-arrays](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/1038-number-of-squareful-arrays) |
 | [2502-sort-the-people](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/2502-sort-the-people) |
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/0013-roman-to-integer) |
+| [0474-ones-and-zeroes](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/0474-ones-and-zeroes) |
 | [2502-sort-the-people](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/2502-sort-the-people) |
 | [3174-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/3174-minimum-number-of-changes-to-make-binary-string-beautiful) |
 ## Sorting
@@ -44,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0474-ones-and-zeroes](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/0474-ones-and-zeroes) |
 | [1038-number-of-squareful-arrays](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/1038-number-of-squareful-arrays) |
 ## Backtracking
 |  |
@@ -58,4 +61,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1038-number-of-squareful-arrays](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/1038-number-of-squareful-arrays) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0474-ones-and-zeroes](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/0474-ones-and-zeroes) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0474-ones-and-zeroes](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/0474-ones-and-zeroes) |
 <!---LeetCode Topics End-->
