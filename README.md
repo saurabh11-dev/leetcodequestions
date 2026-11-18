@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/0013-roman-to-integer) |
 | [2502-sort-the-people](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/2502-sort-the-people) |
+| [3174-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/3174-minimum-number-of-changes-to-make-binary-string-beautiful) |
 ## Sorting
 |  |
 | ------- |
