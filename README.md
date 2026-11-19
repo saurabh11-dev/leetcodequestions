@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0474-ones-and-zeroes](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/0474-ones-and-zeroes) |
 | [1038-number-of-squareful-arrays](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/1038-number-of-squareful-arrays) |
 | [2502-sort-the-people](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/2502-sort-the-people) |
+| [2706-minimum-score-by-changing-two-elements](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/2706-minimum-score-by-changing-two-elements) |
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
 ## Hash Table
 |  |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2502-sort-the-people](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/2502-sort-the-people) |
+| [2706-minimum-score-by-changing-two-elements](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/2706-minimum-score-by-changing-two-elements) |
 ## Two Pointers
 |  |
 | ------- |
@@ -37,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/0011-container-with-most-water) |
+| [2706-minimum-score-by-changing-two-elements](https://github.com/saurabhchaubey2007-jpg/leetcodequestions/tree/master/2706-minimum-score-by-changing-two-elements) |
 ## Math
 |  |
 | ------- |
